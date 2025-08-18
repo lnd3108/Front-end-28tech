@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Câu 1: Tạo form Đăng ký tài khoản</h2>
+    <p>
+      <strong>Yêu cầu:</strong> Tạo form <strong>Đăng ký tài khoản</strong> như
+      bên dưới.
+    </p>
+    <form action="#">
+      <label for="name">Họ tên:</label>
+      <br />
+      <input
+        type="text"
+        id="name"
+        name="fullname"
+        placeholder="Vi du: levana"
+      />
+      <br />
+      <label for="email">Email:</label>
+      <br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Vi du: levana@example.com"
+      />
+      <br />
+      <label for="password">Mật khẩu:</label>
+      <br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Nhập mật khẩu"
+      />
+      <br />
+      <br />
+      <button>Đăng Ký</button>
+    </form>
+    <h2>Câu 2: Tạo form Đăng ký chi tiết</h2>
+    <p>
+      <strong>Yêu cầu:</strong> Tạo form <strong>Đăng ký Chi Tiết</strong> như
+      bên dưới.
+    </p>
+    <label for="name">Họ tên:</label>
+    <br />
+    <input type="text" id="name" name="fullname" />
+    <br />
+    <label for="email">Email</label>
+    <br />
+    <input type="email" id="email" name="email" />
+    <br />
+    <label for="password">Mật khẩu:</label>
+    <br />
+    <input type="password" id="password" name="password" />
+    <br />
+    <label for="confirm-password">Xác nhận mật khẩu:</label>
+    <br />
+    <input type="password" id="confirm-password" name="confirm-password" />
+    <br />
+    <label>Giới Tính:</label>
+    <br />
+    <input type="radio" name="gioitinh" id="nam" value="Nam" />
+    <label for="nam">Nam</label>
+    <br />
+    <input type="radio" name="gioitinh" id="nu" value="Nữ" />
+    <label for="nu">Nữ</label>
+    <br />
+    <input type="radio" name="gioitinh" id="khac" value="Khác" />
+    <label for="khac">Khác</label>
+    <br />
+    <label for="country">Quốc Gia</label>
+    <br />
+    <select name="country" id="country">
+      <option value="vn">Việt Nam</option>
+      <option value="us">Mỹ</option>
+      <option value="jp">Nhật Bản</option>
+    </select>
+    <br />
+    <br />
+    <button>Đăng Ký</button>
+    <h2>Câu 3: Tạo form Đánh giá sản phẩm</h2>
+    <p>
+      <strong>Yêu cầu:</strong> Tạo form <strong>Đánh Giá Sản Phẩm</strong> như
+      bên dưới.
+    </p>
+    <label for="productName">Tên Sản Phẩm:</label>
+    <br />
+    <input type="text" id="productName" name="productName" />
+    <br />
+    <label for="rating">Đánh giá:</label>
+    <br />
+    <input type="radio" name="rating" id="5-star" value="5" />
+    <label for="5-star">5 Sao</label>
+    <br />
+    <input type="radio" name="rating" id="4-star" value="4" />
+    <label for="4-star">4 Sao</label>
+    <br />
+    <input type="radio" name="rating" id="3-star" value="3" />
+    <label for="3-star">3 Sao</label>
+    <br />
+    <input type="radio" name="rating" id="2-star" value="2" />
+    <label for="2-star">2 Sao</label>
+    <br />
+    <input type="radio" name="rating" id="1-star" value="1" />
+    <label for="1-star">1 Sao</label>
+    <br />
+    <label for="comments">Bình Luận</label>
+    <br />
+    <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+    <br />
+    <br />
+    <button>Gửi Đánh Giá</button>
+    <h2>Câu 4: Tạo form Liên hệ</h2>
+    <p>
+      <strong>Yêu cầu:</strong> Tạo form <strong>Liên Hệ</strong> như bên dưới.
+    </p>
+    <label for="name">Họ Và Tên:</label>
+    <br />
+    <input type="text" id="name" name="fullname" />
+    <br />
+    <label for="email">Email:</label>
+    <br />
+    <input type="email" id="email" name="email" />
+    <br />
+    <label for="message">Nội Dung:</label>
+    <br />
+    <textarea id="message" name="message" rows="4" cols="50"></textarea>
+    <br />
+    <br />
+    <button>Gửi Liên Hệ</button>
+    <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
+    <p>
+      <strong>Yêu cầu:</strong> Tạo form
+      <strong>Đặt phòng khách sạn</strong> như bên dưới.
+    </p>
+    <label for="name">Họ Và Tên:</label>
+    <br />
+    <input type="text" id="name" name="fullname" />
+    <br />
+    <label for="email">Email:</label>
+    <br />
+    <input type="email" id="email" name="email" />
+    <br />
+    <label for="checkindate">Ngày nhận phòng:</label>
+    <br />
+    <input type="date" name="checkindate" id="checkindate" />
+    <br />
+    <label for="checkoutdate">Ngày trả phòng:</label>
+    <br />
+    <input type="date" name="checkoutdate" id="checkoutdate" />
+    <br />
+    <label for="roomtype">Loại phòng:</label>
+    <br />
+    <select name="roomtype" id="roomtype">
+      <option value="single">Phòng đơn</option>
+      <option value="double">Phòng đôi</option>
+      <option value="suite" selected>Phòng suite</option>
+    </select>
+    <br />
+    <label for="specialrequest">Yêu Cầu Đặc Biệt:</label>
+    <br />
+    <textarea
+      id="specialrequest"
+      name="specialrequest"
+      rows="4"
+      cols="50"
+    ></textarea>
+    <br />
+    <br />
+    <button>Đặt Phòng</button>
+    <h2>Câu 6: Tạo form Tìm kiếm</h2>
+    <p>
+      <strong>Yêu cầu:</strong> Tạo form <strong>Tìm kiếmn</strong> như bên
+      dưới.
+    </p>
+    <form action="">
+      <input type="text" id="search" name="search" placeholder="Tìm kiếm..." />
+      <button type="submit">Tìm kiếm</button>
+    </form>
+  </body>
+</html>

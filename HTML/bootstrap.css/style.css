@@ -1,0 +1,24 @@
+/* Section-one */
+.section-one {
+  background: #dddddd;
+  padding: 60px 0;
+}
+
+.section-one .inner-box {
+  margin: 15px 0;
+}
+
+.section-one .inner-box i {
+  color: green;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.section-one .inner-box .inner-title {
+  font-size: 20px;
+}
+
+.section-one .inner-box .inner-desc {
+  font-size: 16px;
+}
+/* End-Section-one */

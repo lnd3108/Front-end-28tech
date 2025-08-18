@@ -1,0 +1,46 @@
+.color-red {
+  color: red;
+}
+
+#color-blue {
+  color: blue;
+}
+
+.background-green {
+  background-color: green;
+  width: 200px;
+  height: 100px;
+}
+
+.background-image {
+  background-image: url("../bai1/image.png");
+  background-attachment: fixed;
+  background-size: cover;
+  width: 100%;
+  height: 200px;
+}
+
+.box-model {
+  background-color: green;
+  text-align: center;
+  padding: 50px;
+  border: 8px solid black;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.box-model2 {
+  background-color: red;
+  border: 8px #ddd dashed;
+  padding: 50px;
+  text-align: right;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.font-arial {
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 30px;
+}

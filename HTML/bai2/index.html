@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bai 2</title>
+  </head>
+  <body>
+    <h1>Bài 2: Học HTML</h1>
+    <h2>Câu 1: Bài tập về thẻ video</h2>
+    <p>
+      <b>Yêu cầu:</b> Tạo thư mục đặt tên là videos, sau đó để video bất kỳ vào
+      thư mục videos đó. Tiếp theo, chèn video đó vào trang web bằng cách sử
+      dụng thẻ video và thẻ source. Đường dẫn video là dạng relative (Đường dẫn
+      tương đối). Đặt kích thước video có width bằng 720 và height bằng 405
+      (tương đương tỷ lệ 16/9).
+    </p>
+    <video src="./videos/video-1.mp4" width="720" height="405" controls>
+      Your browser does not support the video tag.
+    </video>
+    <h2>Câu 2: Bài tập về thẻ table</h2>
+    <p>
+      <b>Yêu cầu:</b> Dùng thẻ table, thead, tbody, tr, th, td đã được học để vẽ
+      bảng sau:
+    </p>
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid #ddd;
+      }
+      th,
+      td {
+        padding: 10px;
+      }
+    </style>
+    <table>
+      <thead>
+        <tr>
+          <th colspan="3">Hóa đơn số 1234</th>
+          <th>Ngày 20/11/2022</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td colspan="2">
+            <p>
+              <strong>Thông tin khách hàng</strong>
+            </p>
+            <p>Họ tên: Đặng Phương Nam</p>
+            <p>Số điện thoại: 0123456789</p>
+            <p>Địa chỉ: số 123, đường Abc, thành phố Hà Nội.</p>
+          </td>
+          <td colspan="2">
+            <p><strong>Thông tin vận chuyển đơn hàng</strong></p>
+            <p>Họ tên: Đặng Phương Nam</p>
+            <p>Số điện thoại: 0987654321</p>
+            <p>Địa chỉ: số 234, đường Xyz, thành phố Hà Nội</p>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Tên sản phẩm</strong></td>
+          <td><strong>Số lượng</strong></td>
+          <td><strong>Đơn giá</strong></td>
+          <td><strong>Thành tiền</strong></td>
+        </tr>
+        <tr>
+          <td>Giày nam cao cấp</td>
+          <td>2</td>
+          <td>800.000đ</td>
+          <td>1.600.000đ</td>
+        </tr>
+        <tr>
+          <td>Giày nữ cao cấp</td>
+          <td>1</td>
+          <td>500.000đ</td>
+          <td>500.000đ</td>
+        </tr>
+        <tr>
+          <td colspan="3"><strong>Tạm tính</strong></td>
+          <td>2.600.000đ</td>
+        </tr>
+        <tr>
+          <td colspan="3"><strong>Thuế VAT 10%</strong></td>
+          <td>260.000đ</td>
+        </tr>
+        <tr>
+          <td colspan="3"><strong>Tổng tiền</strong></td>
+          <td>2.860.000đ</td>
+        </tr>
+      </tbody>
+    </table>
+    <h2>Câu 3: Bài tập về thẻ ul, ol, li</h2>
+    <p><strong>Yêu cầu 1:</strong> Tạo danh sách sau sử dụng thẻ ul, li</p>
+    <ul>
+      <li>FaceBook</li>
+      <li>Twitter</li>
+      <li>Instagram</li>
+      <li>LinkedIn</li>
+    </ul>
+    <p><strong>Yêu cầu 2:</strong> Tạo danh sách sau sử dụng thẻ ol, li</p>
+    <ol type="1">
+      <li>FaceBook</li>
+      <li>Twitter</li>
+      <li>Instagram</li>
+      <li>LinkedIn</li>
+    </ol>
+    <p>
+      <strong>Yêu cầu 3:</strong> Tạo danh sách sau sử dụng thẻ ol, li. Có kiểu
+      là chữ La mã viết hoa
+    </p>
+    <ol type="I">
+      <li>FaceBook</li>
+      <li>Twitter</li>
+      <li>Instagram</li>
+      <li>LinkedIn</li>
+    <p><strong>Yêu cầu 4:</strong> Tạo danh sách sau sử dụng thẻ ul, li</p>
+    <ul type="square">
+      <li>Cars</li>
+      <ul type="circle">
+        <li>BMW</li>
+        <ul>
+          <li>X5</li>
+          <li>X6</li>
+          <li>3 Series</li>
+          <li>5 Series</li>
+        </ul>
+        <li>Audi</li>
+        <ul>
+          <li>Audi Q8</li>
+          <li>Audi Q7</li>
+          <li>Audi Q5</li>
+          <li>Audi A4</li>
+        </ul>
+        <li>Mercedes</li>
+        <li>Jaguar</li>
+        <ul>
+          <li>Jaguar XF</li>
+          <li>Jaguar XE</li>
+          <li>Jaguar F-PACE</li>
+          <li>Jaguar I-PACE</li>
+        </ul>
+        <li>Lamborghini</li>
+      </ul>
+      <li>Bikes</li>
+      <ul type="disc">
+        <li>Apache</li>
+        <li>Bullet</li>
+        <li>Harley Davidson</li>
+        <li>Kawasaki</li>
+        <li>Ducati</li>
+      </ul>
+      <li>Aeroplanes</li>
+      <ul type="circle">
+        <li>Air India</li>
+        <li>IndiGo</li>
+        <li>SpiceJet</li>
+        <li>Vistara</li>
+        <li>GoAir</li>
+      </ul>
+      <li>Trains</li>
+      <li>Ships</li>
+    </ul>
+    <p><strong>Yêu cầu 5:</strong> Tạo danh sách sau sử dụng thẻ ol, li</p>
+    <ol type="I">
+      <li>Background Skills</li>
+      <ol type="A">
+        <li>Unix Commands</li>
+        <li>Git</li>
+      </ol>
+      <li>HTML</li>
+      <ol type="A">
+        <li>Minimal Page</li>
+        <li>Responsive Design</li>
+        <li>Forms</li>
+        <li>Tables</li>
+        <ol type="i">
+          <li>Unordered List</li>
+          <li>Ordered List</li>
+          <li>Description List</li>
+          <li>Table</li>
+        </ol>
+        <li>Semantic HTML</li>
+        <ol type="i">
+          <li>Absolute</li>
+          <li>Relative</li>
+        </ol>
+        <li>Accessibility</li>
+      </ol>
+      <li>CSS</li>
+      <ol type="A">
+        <li>Anatomy</li>
+        <li>Selectors</li>
+        <ol type="i">
+          <li>Element</li>
+          <li>Class</li>
+          <li>ID</li>
+          <li>Attribute</li>
+        </ol>
+        <li>Box Model</li>
+        <li>Flexbox</li>
+        <li>Grid</li>
+      </ol>
+      <li>JavaScript</li>
+      <ol type="A">
+        <li>Python</li>
+        <li>Java</li>
+      </ol>
+      <li>React</li>
+      <ol type="A">
+        <li>Flat File</li>
+        <li>Component</li>
+      </ol>
+    </ol>
+
+    <h2>Câu 4: Bài tập về thẻ iframe</h2>
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/zqJ1QhfCjd0?si=PvxINMM3yieCdCFG"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+    <br />
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.3363713067747!2d105.84792777926936!3d21.01922283817784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135abed53b4f2f1%3A0xa57d6304893ecee4!2zMjUgUC5Iw6BtIExvbmcsIEjDoG5nIELDoGksIEhvw6BuIEtp4bq_bSwgSMOgIE7hu5lpLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1754473314868!5m2!1svi!2s"
+      width="600"
+      height="450"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </body>
+</html>

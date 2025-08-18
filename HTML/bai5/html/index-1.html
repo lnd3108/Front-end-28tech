@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bai 5</title>
+  </head>
+  <body>
+    <style>
+      .box1,
+      .box2 {
+        background: blue;
+        border: 3px solid black;
+        width: 150px;
+        height: 150px;
+        font-size: 30px;
+      }
+
+      .box2 {
+        position: relative;
+        top: 30px;
+        left: 50px;
+      }
+
+      .box3 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        background: orange;
+        border: 3px solid black;
+        width: 80px;
+        height: 80px;
+        font-size: 20px;
+      }
+
+      .box4 {
+        position: fixed;
+        top: 0;
+        left: 0;
+        background: orange;
+        border: 3px solid black;
+        width: 80px;
+        height: 80px;
+        font-size: 20px;
+      }
+    </style>
+    <div class="box1">box 1</div>
+    <div class="box2">
+      box 2
+      <div class="box3">
+        box 3
+        <div class="box4">box 4</div>
+      </div>
+    </div>
+  </body>
+</html>
