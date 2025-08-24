@@ -22,3 +22,35 @@
   font-size: 16px;
 }
 /* End-Section-one */
+
+.section-two {
+  margin-top: 60px;
+}
+
+.section-two .inner-main {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.section-two .inner-head {
+  background: -webkit-linear-gradient(-30deg, #f57f20, #d62b08 100%);
+  text-align: center;
+  padding: 10px;
+}
+
+.section-two .inner-head .inner-title {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.section-two .inner-body {
+  border: 1px solid #dddddd;
+  padding: 20px;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Section-3 */
+
+
+/* End-Section-3 */

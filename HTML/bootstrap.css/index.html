@@ -22,47 +22,544 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="./style.css" />
 
     <title>Hello, world!</title>
   </head>
   <body>
+    <!-- Section-one -->
+    <style>
+      .section-one .inner-main {
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .section-one .inner-head {
+        background: -webkit-linear-gradient(-30deg, #f57f20, #d62b08 100%);
+        text-align: center;
+        padding: 10px;
+      }
+
+      .section-one .inner-head .inner-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: #fff;
+      }
+
+      .section-one .inner-body {
+        border: 1px solid #ddd;
+        padding: 20px;
+        border-radius: 0 0 10px 10px;
+      }
+
+      .section-one .card-header {
+        background: #fff;
+        border: 0;
+        padding: 0;
+      }
+
+      .section-one .card {
+        border: 0;
+      }
+
+      .section-one .btn {
+        border: 1px solid transparent;
+        color: #f57f20;
+        text-decoration: none;
+      }
+
+      .section-one .btn:focus {
+        box-shadow: none;
+      }
+
+      .section-one .card {
+        margin-bottom: 10px;
+      }
+
+      .section-one .btn .collapsed {
+        border: 1px solid #ddd;
+        margin-bottom: 5px;
+        color: black;
+      }
+    </style>
+
     <div class="section-one">
       <div class="container">
         <div class="row">
-          <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 col-sm-12">
-            <div class="inner-box">
-              <i class="fa-solid fa-desktop"></i>
-              <h3 class="inner-title">Lorem ipsum dolor sit.</h3>
-              <p class="inner-desc">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                Dignissimos iure impedit, distinctio expedita quidem architecto!
-              </p>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 col-sm-12">
-            <div class="inner-box">
-              <i class="fa-solid fa-desktop"></i>
-              <h3 class="inner-title">Lorem ipsum dolor sit.</h3>
-              <p class="inner-desc">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                Dignissimos iure impedit, distinctio expedita quidem architecto!
-              </p>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 col-sm-12">
-            <div class="inner-box">
-              <i class="fa-solid fa-desktop"></i>
-              <h3 class="inner-title">Lorem ipsum dolor sit.</h3>
-              <p class="inner-desc">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                Dignissimos iure impedit, distinctio expedita quidem architecto!
-              </p>
+          <div class="col-12">
+            <div class="inner-main">
+              <div class="inner-head">
+                <h2 class="inner-title">Câu hỏi Thường gặp</h2>
+              </div>
+              <div class="inner-body">
+                <!-- Collapse -->
+                <div class="accordion" id="accordionExample">
+                  <div class="card">
+                    <div class="card-header" id="headingOne">
+                      <h2 class="mb-0">
+                        <button
+                          class="btn btn-link btn-block text-left"
+                          type="button"
+                          data-toggle="collapse"
+                          data-target="#collapseOne"
+                          aria-expanded="true"
+                          aria-controls="collapseOne"
+                        >
+                          Logo la gi
+                        </button>
+                      </h2>
+                    </div>
+
+                    <div
+                      id="collapseOne"
+                      class="collapse show"
+                      aria-labelledby="headingOne"
+                      data-parent="#accordionExample"
+                    >
+                      <div class="card-body">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing
+                        elit. Dolor neque, laudantium quidem id repellat ex
+                        ipsam incidunt. Laboriosam, perspiciatis quam.
+                        <code>.show</code> class.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header" id="headingTwo">
+                      <h2 class="mb-0">
+                        <button
+                          class="btn btn-link btn-block text-left collapsed"
+                          type="button"
+                          data-toggle="collapse"
+                          data-target="#collapseTwo"
+                          aria-expanded="false"
+                          aria-controls="collapseTwo"
+                        >
+                          Lorem, ipsum dolor sit amet consectetur adipisicing
+                          elit. Id quam commodi doloribus?
+                        </button>
+                      </h2>
+                    </div>
+                    <div
+                      id="collapseTwo"
+                      class="collapse"
+                      aria-labelledby="headingTwo"
+                      data-parent="#accordionExample"
+                    >
+                      <div class="card-body">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Possimus natus, qui hic excepturi fugiat cum assumenda
+                        voluptate itaque obcaecati sunt numquam ab pariatur
+                        iste. Quas!
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header" id="headingThree">
+                      <h2 class="mb-0">
+                        <button
+                          class="btn btn-link btn-block text-left collapsed"
+                          type="button"
+                          data-toggle="collapse"
+                          data-target="#collapseThree"
+                          aria-expanded="false"
+                          aria-controls="collapseThree"
+                        >
+                          Lorem ipsum dolor sit amet consectetur.
+                        </button>
+                      </h2>
+                    </div>
+                    <div
+                      id="collapseThree"
+                      class="collapse"
+                      aria-labelledby="headingThree"
+                      data-parent="#accordionExample"
+                    >
+                      <div class="card-body">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing
+                        elit. Vel unde tempore ad autem iste nulla! Suscipit,
+                        quia ullam!
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- End-Collapse -->
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
+
+    <!-- End-Section-one -->
+
+    <!-- Section-two -->
+    <style>
+      .section-two {
+        margin-top: 60px;
+      }
+
+      .section-two .inner-main {
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .section-two .inner-head {
+        background: -webkit-linear-gradient(-30deg, #f57f20, #d62b08 100%);
+        text-align: center;
+        padding: 10px;
+      }
+
+      .section-two .inner-head .inner-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: #fff;
+      }
+
+      .section-two .inner-head .inner-desc {
+        color: #fff;
+      }
+
+      .section-two .inner-body {
+        border: 1px solid #ddd;
+        padding: 20px;
+        border-radius: 0 0 10px 10px;
+      }
+
+      .section-two .button {
+        background: -webkit-linear-gradient(-30deg, #f57f20, #d62b08 100%);
+        color: #fff;
+        border: 0;
+        font-weight: 600;
+        padding: 10px 30px;
+        border-radius: 45px;
+        cursor: pointer;
+      }
+    </style>
+
+    <div class="section-two">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="inner-main">
+              <div class="inner-head">
+                <h2 class="inner-title">Lorem ipsum dolor sit amet.</h2>
+                <p class="inner-desc">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga,
+                  sit.
+                </p>
+              </div>
+              <div class="inner-body">
+                <form action="">
+                  <div class="row">
+                    <div class="col-xl-6">
+                      <div class="form-group">
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Họ Và Tên*"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-xl-6">
+                      <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Số Điện Thoại*"
+                      />
+                    </div>
+                    <div class="col-xl-12">
+                      <textarea
+                        class="form-control"
+                        placeholder="Nội Dung*"
+                      ></textarea>
+                    </div>
+                    <div class="col-xl-12 text-center">
+                      <button class="button">Gửi Ngay</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End-Section-two -->
+
+    <!-- Section-three -->
+    <style>
+      .section-three {
+        margin-top: 60px;
+      }
+
+      /* .section-three .inner-main {
+        border: 3px solid -webkit-linear-gradient(-30deg, #f57f20, #d62b08 100%);
+        border-radius: 10px;
+        overflow: hidden;
+      } */
+
+      .section-three .inner-body {
+        border: 10px solid #ddd;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 50px;
+      }
+
+      .section-three .button {
+        background: green;
+        color: #fff;
+        border: 0;
+        font-weight: 600;
+        padding: 10px 30px;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+    </style>
+
+    <div class="section-three">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="inner-main">
+              <div class="inner-body">
+                <form action="">
+                  <div class="row">
+                    <div class="col-xl-6">
+                      <div class="form-group">
+                        <label for="exampleFormControlInput1">Your Name</label>
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="exampleFormControlInput1"
+                          placeholder="Content"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-xl-6">
+                      <div class="form-group">
+                        <label for="exampleFormControlInput1"
+                          >Email address</label
+                        >
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="exampleFormControlInput1"
+                          placeholder="name@example.com"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-xl-12">
+                      <label for="exampleFormControlInput1">Subject</label>
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="exampleFormControlInput1"
+                        placeholder="Content"
+                      />
+                    </div>
+                    <div class="col-xl-12">
+                      <div class="form-group">
+                        <label for="exampleFormControlInput1">Message</label>
+                        <textarea
+                          class="form-control"
+                          placeholder="Nội Dung*"
+                        ></textarea>
+                      </div>
+                    </div>
+                    <div class="col-xl-12">
+                      <div class="col-xl-12 text-center">
+                        <button class="button">Gửi Ngay</button>
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End-Section-three -->
+
+    <!-- Section-4 -->
+
+    <style>
+      .section-4 {
+        margin: 80px;
+        padding: 60px;
+      }
+    </style>
+
+    <div class="section-4">
+      <div class="comtainer">
+        <div class="row">
+          <!-- Button trigger modal -->
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-toggle="modal"
+            data-target="#exampleModal"
+          >
+            Launch demo modal
+          </button>
+
+          <!-- Modal -->
+          <div
+            class="modal fade"
+            id="exampleModal"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="exampleModalLabel">
+                    Modal title
+                  </h5>
+                  <button
+                    type="button"
+                    class="close"
+                    data-dismiss="modal"
+                    aria-label="Close"
+                  >
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+                </div>
+                <div class="modal-body">...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End-Section-4 -->
+
+    <!-- Tabs Product -->
+
+    <style>
+      .section-four {
+        margin: 80px 0;
+        padding: 60px 0;
+      }
+
+      .col-xl-20 {
+        position: relative;
+        width: 100%;
+        padding-right: 15px;
+        padding-left: 15px;
+      }
+
+      @media (min-width: 1200px) {
+        .col-xl-20 {
+          -ms-flex: 0 0 20%;
+          flex: 0 0 20%;
+          max-width: 20%;
+        }
+      }
+    </style>
+
+    <div class="section-four">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="inner-head">
+              <h2 class="inner-title">Thảm Tấm Đế Cao Su</h2>
+              <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active"
+                    id="home-tab"
+                    data-toggle="tab"
+                    data-target="#home"
+                    type="button"
+                    role="tab"
+                    aria-controls="home"
+                    aria-selected="true"
+                  >
+                    Sản Phẩm Mới
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="profile-tab"
+                    data-toggle="tab"
+                    data-target="#profile"
+                    type="button"
+                    role="tab"
+                    aria-controls="profile"
+                    aria-selected="false"
+                  >
+                    Sản Phẩm Nổi Bật
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="contact-tab"
+                    data-toggle="tab"
+                    data-target="#contact"
+                    type="button"
+                    role="tab"
+                    aria-controls="contact"
+                    aria-selected="false"
+                  >
+                    Khuyến Mãi
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-content" id="myTabContent">
+              <div
+                class="tab-pane fade show active"
+                id="home"
+                role="tabpanel"
+                aria-labelledby="home-tab"
+              >
+                <h3>Tab Sản Phẩm Mới</h3>
+                <div class="row">
+                  <div class="col-xl-20 col-lg-3 col-md-6 col-sm-6 col-6">
+                    <div class="product-item">Ảnh, Tiêu Đề, Giá,.......</div>
+                  </div>
+                  <div class="col-xl-20 col-lg-3 col-md-6 col-sm-6 col-6">
+                    <div class="product-item">Ảnh, Tiêu Đề, Giá,.......</div>
+                  </div>
+                  <div class="col-xl-20 col-lg-3 col-md-6 col-sm-6 col-6">
+                    <div class="product-item">Ảnh, Tiêu Đề, Giá,.......</div>
+                  </div>
+                  <div class="col-xl-20 col-lg-3 col-md-6 col-sm-6 col-6">
+                    <div class="product-item">Ảnh, Tiêu Đề, Giá,.......</div>
+                  </div>
+                  <div class="col-xl-20 col-lg-3 col-md-6 col-sm-6 col-6">
+                    <div class="product-item">Ảnh, Tiêu Đề, Giá,.......</div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="profile"
+                role="tabpanel"
+                aria-labelledby="profile-tab"
+              >
+                <h3>Tab Sản Phẩm Nổi Bật</h3>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="contact"
+                role="tabpanel"
+                aria-labelledby="contact-tab"
+              >
+                <h3>Tab Khuyến Mãi</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- End-Tabs Product -->
 
     <script
       src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
